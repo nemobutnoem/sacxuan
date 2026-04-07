@@ -333,6 +333,35 @@ button {
     background: #140f0d;
 }
 
+.library-video-card--preview {
+    position: relative;
+    display: block;
+}
+
+.library-video-card--preview img:first-child {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.library-video-card__play {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 67.823px;
+    height: 67.823px;
+    transform: translate(-50%, -50%);
+    display: grid;
+    place-items: center;
+    pointer-events: none;
+}
+
+.library-video-card__play img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
 .library-pager {
     display: flex;
     justify-content: center;
