@@ -6,48 +6,261 @@
     <title>Sac Xuan Cua Mau</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800;900&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="/styles.css" />
+    <link rel="stylesheet" href="/site-layout.css" />
 </head>
-<body class="home-page">
-    <header class="home-nav-exact" id="topbar">
-        <img class="home-nav-exact__image" src="/media/home/nav-exact.png" alt="Primary navigation" />
-        <a class="home-nav-exact__link home-nav-exact__link--brand" href="/index.html" aria-label="Sac Xuan Cua Mau"></a>
-        <a class="home-nav-exact__link home-nav-exact__link--intro" href="/introduction.html" aria-label="Introduction"></a>
-        <a class="home-nav-exact__link home-nav-exact__link--knowledge" href="#knowledge-core" aria-label="Knowledge"></a>
-        <a class="home-nav-exact__link home-nav-exact__link--temples" href="#temples" aria-label="Temples and Palaces"></a>
-        <a class="home-nav-exact__link home-nav-exact__link--culture" href="#culture-arts" aria-label="Culture and Arts"></a>
-        <a class="home-nav-exact__link home-nav-exact__link--community" href="#community" aria-label="Community"></a>
-        <a class="home-nav-exact__link home-nav-exact__link--library" href="#library" aria-label="Library"></a>
-    </header>
+<body class="home-page" data-nav="home">
+    <div data-site-header></div>
 
-    <main class="home-main home-main--exact">
-        <section class="home-exact-section" id="hero">
-            <img class="section-exact-image" src="/media/home/hero-exact.png" alt="Hero banner" />
+    <main class="home-main">
+        <section class="hero hero--coded" id="hero">
+            <video class="hero__video" autoplay muted loop playsinline>
+                <source src="/media/hero-fire.mp4" type="video/mp4" />
+            </video>
+            <div class="hero__overlay"></div>
+            <div class="hero__inner">
+                <div class="hero__content">
+                    <p class="hero__kicker">Spiritual Cultural Heritage</p>
+                    <h1 class="hero__title">The Radiance of Spring at the Mother Goddess's Gate</h1>
+                    <p class="hero__lead">
+                        A sanctuary of knowledge, faith, and the vibrant beauty of the Mother Goddesses Worship,
+                        a UNESCO Intangible Cultural Heritage of Humanity.
+                    </p>
+                </div>
+            </div>
         </section>
 
-        <section class="home-exact-section" id="chronicles">
-            <img class="section-exact-image" src="/media/home/chronicles-exact.png" alt="Latest chronicles section" />
+        <section class="section section--paper section--chronicles" id="chronicles">
+            <div class="chronicles">
+                <div class="chronicles__content">
+                    <p class="section-kicker chronicles__kicker">Spiritual Heritage</p>
+                    <h2 class="section-title chronicles__title">Latest Chronicles</h2>
+                    <p class="section-lead chronicles__lead">
+                        The Mother Goddess belief is a unique cultural and spiritual heritage of the Vietnamese
+                        people, embodying reverence for ancestral roots, nature, and the feminine principle.
+                        Explore its vibrant history, sacred rituals, and timeless significance.
+                    </p>
+                    <a class="inline-link chronicles__link" href="/introduction.html">
+                        Explore now
+                        <span aria-hidden="true"></span>
+                    </a>
+                </div>
+            </div>
         </section>
 
-        <section class="home-exact-section" id="featured">
-            <img class="section-exact-image" src="/media/home/featured-exact.png" alt="Featured articles section" />
+        <section class="section section--featured" id="featured">
+            <div class="featured featured--exact">
+                <div class="featured__visual" aria-hidden="true">
+                    <img class="featured__halo" src="/media/home/featured-node/featured-halo-node.png" alt="" />
+                    <img class="featured__figure" src="/media/home/featured-node/featured-figure-node.png" alt="" />
+                    <img class="featured__floor" src="/media/home/featured-node/featured-bottom-left-node.png" alt="" />
+                    <img class="featured__floor-small" src="/media/home/featured-node/featured-bottom-left-small-node.png" alt="" />
+                </div>
+                <img class="featured__ornament-top" src="/media/home/featured-node/featured-top-right-node.png" alt="" aria-hidden="true" />
+                <img class="featured__fruit" src="/media/home/featured-node/featured-right-vine-node.png" alt="" aria-hidden="true" />
+
+                <div class="featured__copy">
+                    <p class="section-kicker">Coming up</p>
+                    <h2 class="section-title">Featured Articles</h2>
+
+                    <div class="featured__list">
+                        <article class="featured-item">
+                            <img src="/media/home/featured-node/featured-thumb-1-node.png" alt="Featured article thumbnail" />
+                            <div>
+                                <p class="featured-item__tag">News</p>
+                                <h3>Mother Goddess Worship in Vietnam: A Unique Spiritual Heritage of National Culture</h3>
+                                <p class="featured-item__excerpt">
+                                    Mother Goddess worship is more than just a folk belief; it profoundly reflects
+                                    Vietnamese identity through ritual, memory, and communal reverence.
+                                </p>
+                            </div>
+                        </article>
+
+                        <article class="featured-item">
+                            <img src="/media/home/featured-node/featured-thumb-2-node.png" alt="Featured article thumbnail" />
+                            <div>
+                                <p class="featured-item__tag">Culture</p>
+                                <h3>The Value of Hau Dong: A Living Spiritual Heritage in Vietnamese Culture</h3>
+                                <p class="featured-item__excerpt">
+                                    Hau Dong rituals weave together costume, music, gesture, and devotion into one
+                                    of the most distinctive living art forms of Vietnamese spirituality.
+                                </p>
+                            </div>
+                        </article>
+
+                        <article class="featured-item">
+                            <img src="/media/home/featured-node/featured-thumb-3-node.png" alt="Featured article thumbnail" />
+                            <div>
+                                <p class="featured-item__tag">Research</p>
+                                <h3>The Sacred Spirit of Mother Goddess Worship Through Vietnamese Folk Festivals</h3>
+                                <p class="featured-item__excerpt">
+                                    Seasonal festivals reveal how belief is preserved through shared memory, sacred
+                                    performance, and local community participation.
+                                </p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
         </section>
 
-        <section class="home-exact-section" id="knowledge-core">
-            <img class="section-exact-image" src="/media/home/knowledge-exact.png" alt="Essential knowledge section" />
+        <section class="section section--knowledge" id="knowledge-core">
+            <div class="section-center">
+                <h2 class="section-title">Essential Knowledge</h2>
+                <p class="section-lead">
+                    A foundational guide for those beginning their journey into the Belief in the Mother Goddesses of the Three Palaces.
+                </p>
+            </div>
+
+            <div class="knowledge-grid">
+                <article class="knowledge-card">
+                    <h3>Introduction to Mother Goddess Religion</h3>
+                    <p>Origins, history, and the most fundamental concepts.</p>
+                    <a class="inline-link" href="/introduction.html">
+                        Learn more
+                        <span aria-hidden="true"></span>
+                    </a>
+                </article>
+
+                <article class="knowledge-card">
+                    <h3>The Four Palaces System</h3>
+                    <p>Learn about the cosmology and sacred hierarchy of the Four Palaces.</p>
+                    <a class="inline-link" href="/library.html">
+                        Learn more
+                        <span aria-hidden="true"></span>
+                    </a>
+                </article>
+
+                <article class="knowledge-card">
+                    <h3>Basic Rituals</h3>
+                    <p>Key rituals, etiquette, and spiritual meaning for newcomers.</p>
+                    <a class="inline-link" href="#community">
+                        Learn more
+                        <span aria-hidden="true"></span>
+                    </a>
+                </article>
+            </div>
         </section>
 
-        <section class="home-exact-section" id="temples">
-            <img class="section-exact-image" src="/media/home/temples-exact.png" alt="Famous temples and palaces section" />
+        <section class="section section--temples" id="temples">
+            <div class="temples__head">
+                <div>
+                    <p class="section-kicker">Constantly Updated</p>
+                    <h2 class="section-title">Famous Temples &amp; Palaces</h2>
+                </div>
+
+                <a class="inline-link" href="/library.html">
+                    Learn more
+                    <span aria-hidden="true"></span>
+                </a>
+            </div>
+
+            <div class="temples__grid">
+                <article class="temple-card">
+                    <img src="/media/home/temples-node/temple-card-1-node.png" alt="Tay Ho Palace" />
+                    <div class="temple-card__meta">
+                        <p>Tay Ho, Hanoi</p>
+                        <h3>Tay Ho Palace</h3>
+                    </div>
+                </article>
+
+                <article class="temple-card">
+                    <img src="/media/home/temples-node/temple-card-2-node.png" alt="Phu Day Temple" />
+                    <div class="temple-card__meta">
+                        <p>Vu Ban, Nam Dinh</p>
+                        <h3>Phu Day Temple</h3>
+                    </div>
+                </article>
+
+                <article class="temple-card">
+                    <img src="/media/home/temples-node/temple-card-3-node.png" alt="Bao Ha Temple" />
+                    <div class="temple-card__meta">
+                        <p>Bao Yen, Lao Cai</p>
+                        <h3>Bao Ha Temple</h3>
+                    </div>
+                </article>
+            </div>
         </section>
 
-        <section class="home-exact-section" id="community">
-            <img class="section-exact-image" src="/media/home/discourse-exact.png" alt="Latest discourse section" />
+        <section class="section section--discourse" id="community">
+            <div class="discourse">
+                <div class="discourse__copy">
+                    <p class="section-kicker">Community</p>
+                    <h2 class="section-title">Latest Discourse</h2>
+                    <p>Join our community to share insights and seek guidance on our sacred cultural heritage.</p>
+                    <a class="discourse__cta" href="/library.html">Join the Discourse</a>
+                </div>
+
+                <div class="discourse__list">
+                    <article class="discourse-item">
+                        <div class="discourse-item__avatar">M</div>
+                        <div>
+                            <h3>Guidance on preparing offerings for the Incarnation of the Ninth Holy Damsel</h3>
+                            <p>By Minh Anh • 2 hours ago</p>
+                        </div>
+                        <div class="discourse-item__count">18</div>
+                    </article>
+
+                    <article class="discourse-item">
+                        <div class="discourse-item__avatar">H</div>
+                        <div>
+                            <h3>The spiritual significance of the "Moi" dance in mediumship rituals</h3>
+                            <p>By Hoang Duc • 5 hours ago</p>
+                        </div>
+                        <div class="discourse-item__count">24</div>
+                    </article>
+
+                    <article class="discourse-item">
+                        <div class="discourse-item__avatar">K</div>
+                        <div>
+                            <h3>Pilgrimage experiences at Phu Day during the festive season</h3>
+                            <p>By Thanh Huong • 1 hour ago</p>
+                        </div>
+                        <div class="discourse-item__count">12</div>
+                    </article>
+
+                    <article class="discourse-item">
+                        <div class="discourse-item__avatar">T</div>
+                        <div>
+                            <h3>How to prepare offerings for the incarnation of Co Chin</h3>
+                            <p>By Minh Anh • 2 hours ago</p>
+                        </div>
+                        <div class="discourse-item__count">30</div>
+                    </article>
+                </div>
+            </div>
         </section>
 
-        <section class="home-exact-section" id="culture-arts">
-            <img class="section-exact-image" src="/media/home/media-exact.png" alt="Images and videos section" />
+        <section class="section section--media" id="culture-arts">
+            <div class="section-center">
+                <p class="section-kicker">Multimedia Gallery</p>
+                <h2 class="section-title">Images and Videos</h2>
+                <p class="section-lead">
+                    A visual gateway for those beginning their journey into the Belief in the Mother Goddesses of the Three Palaces.
+                </p>
+                <a class="inline-link media-link" href="/library.html">
+                    See more
+                    <span aria-hidden="true"></span>
+                </a>
+            </div>
+
+            <div class="media-grid">
+                <article class="media-card">
+                    <img src="/media/home/media-node/media-video-1-node.png" alt="Gallery preview 1" />
+                    <span class="media-card__play" aria-hidden="true"></span>
+                </article>
+
+                <article class="media-card">
+                    <img src="/media/home/media-node/media-video-2-node.png" alt="Gallery preview 2" />
+                    <span class="media-card__play" aria-hidden="true"></span>
+                </article>
+
+                <article class="media-card">
+                    <img src="/media/home/media-node/media-video-3-node.png" alt="Gallery preview 3" />
+                    <span class="media-card__play" aria-hidden="true"></span>
+                </article>
+            </div>
         </section>
 
         <section class="contact-section">
@@ -94,8 +307,8 @@
         </section>
     </main>
 
-    <footer class="home-footer-exact" id="library">
-        <img class="home-footer-exact__image" src="/media/home/footer-exact.png" alt="Footer" />
-    </footer>
+    <div data-site-footer></div>
+    <script src="/site-layout.js"></script>
+    <script src="/app.js"></script>
 </body>
 </html>

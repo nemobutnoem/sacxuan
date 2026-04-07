@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sac Xuan Cua Mau | Library</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/library.css" />
+</head>
+<body class="library-page">
+    <header class="library-header" id="topbar">
+        <div class="library-header__inner">
+            <a class="library-brand" href="/index.html" aria-label="Sac Xuan Cua Mau">
+                <span class="library-brand__cap">S</span><span class="library-brand__rest">ac Xuan Cua Mau</span>
+            </a>
+            <nav class="library-nav" aria-label="Primary">
+                <a href="/introduction.html">Introduction</a>
+                <a href="/index.html#knowledge-core">Knowledge</a>
+                <a href="/index.html#temples">Temples and Palaces</a>
+                <a href="/index.html#culture-arts">Culture &amp; Arts</a>
+                <a href="/index.html#community">Community</a>
+                <a class="is-active" href="/library.html">Library</a>
+            </nav>
+            <button class="library-search" type="button" aria-label="Search">
+                <img src="/media/library/library-search.svg" alt="" aria-hidden="true" />
+            </button>
+        </div>
+    </header>
+
+    <main class="library-main">
+        <section class="library-hero" aria-labelledby="library-title">
+            <div class="library-hero__canvas">
+                <div class="library-hero__panel"></div>
+                <div class="library-hero__top-divider" aria-hidden="true"></div>
+                <img class="library-hero__lady" src="/media/library/library-hero-lady.png" alt="" aria-hidden="true" />
+                <img class="library-hero__ornament" src="/media/library/library-hero-ornament.png" alt="" aria-hidden="true" />
+                <div class="library-hero__copy">
+                    <h1 id="library-title">Library</h1>
+                    <p>
+                        A sanctuary for preserving and sharing precious documents, research projects,
+                        and multimedia resources on the Mother Goddess religion.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="library-gallery">
+            <div class="library-gallery__frame" aria-hidden="true"></div>
+
+            <div class="library-tabs" role="tablist" aria-label="Library media tabs">
+                <button class="library-tab is-active" type="button" role="tab" aria-selected="true" aria-controls="library-panel-images" id="library-tab-images" data-target="images">
+                    Image
+                </button>
+                <button class="library-tab" type="button" role="tab" aria-selected="false" aria-controls="library-panel-videos" id="library-tab-videos" data-target="videos">
+                    Video
+                </button>
+            </div>
+
+            <section class="library-panel is-active" id="library-panel-images" role="tabpanel" aria-labelledby="library-tab-images" data-panel="images">
+                <div class="library-grid library-grid--wide">
+                    <figure class="library-card library-card--wide"><img src="/media/library/library-image-tab-1.jpg" alt="Temple gate in the archive gallery" /></figure>
+                    <figure class="library-card library-card--wide"><img src="/media/library/library-image-tab-2.jpg" alt="Colorful shrine details in the archive gallery" /></figure>
+                    <figure class="library-card library-card--wide"><img src="/media/library/library-image-tab-3.jpg" alt="Offerings and ritual objects in the archive gallery" /></figure>
+                </div>
+
+                <div class="library-grid library-grid--wide">
+                    <figure class="library-card library-card--wide"><img src="/media/library/library-image-tab-4.jpg" alt="Ceremonial display from the archive gallery" /></figure>
+                    <figure class="library-card library-card--wide"><img src="/media/library/library-image-tab-5.jpg" alt="Altar arrangement in the archive gallery" /></figure>
+                    <figure class="library-card library-card--wide"><img src="/media/library/library-image-tab-6.jpg" alt="Ritual altar lighting in the archive gallery" /></figure>
+                </div>
+
+                <div class="library-grid library-grid--tall">
+                    <figure class="library-card library-card--tall"><img src="/media/library/library-image-tab-7.jpg" alt="Portrait from the archive gallery" /></figure>
+                    <figure class="library-card library-card--tall"><img src="/media/library/library-image-tab-8.jpg" alt="Yellow costume portrait from the archive gallery" /></figure>
+                    <figure class="library-card library-card--tall"><img src="/media/library/library-image-tab-9.jpg" alt="Green ceremonial costume from the archive gallery" /></figure>
+                    <figure class="library-card library-card--tall"><img src="/media/library/library-image-tab-10.jpg" alt="Blue ceremonial costume from the archive gallery" /></figure>
+                    <figure class="library-card library-card--tall"><img src="/media/library/library-image-tab-11.jpg" alt="Performer with ceremonial props from the archive gallery" /></figure>
+                </div>
+
+                <div class="library-grid library-grid--tall">
+                    <figure class="library-card library-card--tall"><img src="/media/library/library-image-tab-12.jpg" alt="Red ceremonial costume from the archive gallery" /></figure>
+                    <figure class="library-card library-card--tall"><img src="/media/library/library-image-tab-13.jpg" alt="Traditional costume portrait from the archive gallery" /></figure>
+                    <figure class="library-card library-card--tall"><img src="/media/library/library-image-tab-14.jpg" alt="Ceremonial fabric display from the archive gallery" /></figure>
+                    <figure class="library-card library-card--tall"><img src="/media/library/library-image-tab-15.jpg" alt="Red costume portrait from the archive gallery" /></figure>
+                    <figure class="library-card library-card--tall"><img src="/media/library/library-image-tab-16.jpg" alt="Seated ritual performance from the archive gallery" /></figure>
+                </div>
+            </section>
+
+            <section class="library-panel" id="library-panel-videos" role="tabpanel" aria-labelledby="library-tab-videos" data-panel="videos" hidden>
+                <div class="library-grid library-grid--wide">
+                    <article class="library-video-card">
+                        <video controls preload="metadata" poster="/media/library/library-image-tab-3.jpg">
+                            <source src="/media/gallery/gallery-1.mp4" type="video/mp4" />
+                        </video>
+                    </article>
+                    <article class="library-video-card">
+                        <video controls preload="metadata" poster="/media/library/library-image-tab-5.jpg">
+                            <source src="/media/gallery/gallery-2.mp4" type="video/mp4" />
+                        </video>
+                    </article>
+                    <article class="library-video-card">
+                        <video controls preload="metadata" poster="/media/library/library-image-tab-6.jpg">
+                            <source src="/media/gallery/gallery-3.mp4" type="video/mp4" />
+                        </video>
+                    </article>
+                </div>
+            </section>
+
+            <div class="library-pager" aria-hidden="true">
+                <button class="library-pager__arrow" type="button">
+                    <img src="/media/library/library-carousel-prev.svg" alt="" />
+                </button>
+                <button class="library-pager__arrow" type="button">
+                    <img src="/media/library/library-carousel-next.svg" alt="" />
+                </button>
+            </div>
+
+            <div class="library-dots" aria-hidden="true">
+                <span class="library-dots__item is-active"></span>
+                <span class="library-dots__item"></span>
+            </div>
+
+            <div class="library-gallery__corner" aria-hidden="true"></div>
+        </section>
+    </main>
+
+    <footer class="library-footer">
+        <div class="library-footer__texture" aria-hidden="true"></div>
+        <div class="library-footer__grid">
+            <div class="library-footer__brand">
+                <h2>SAC XUAN CUA MAU</h2>
+                <p>Exploring and preserving Vietnam's spiritual heritage through a modern and scholarly lens.</p>
+            </div>
+
+            <div class="library-footer__columns">
+                <div class="library-footer__column">
+                    <h3>Explore</h3>
+                    <a href="/introduction.html">Introduction</a>
+                    <a href="/index.html#knowledge-core">Knowledge</a>
+                    <a href="/index.html#temples">Temples and Palaces</a>
+                    <a href="/index.html#culture-arts">Culture &amp; Arts</a>
+                    <a href="/index.html#community">Community</a>
+                    <a href="/library.html">Library</a>
+                </div>
+
+                <div class="library-footer__column">
+                    <h3>Connect</h3>
+                    <a href="https://www.facebook.com/" target="_blank" rel="noreferrer">Facebook</a>
+                    <a href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram</a>
+                    <a href="https://www.youtube.com/" target="_blank" rel="noreferrer">YouTube</a>
+                </div>
+            </div>
+        </div>
+
+        <img class="library-footer__divider" src="/media/library/library-footer-divider.svg" alt="" aria-hidden="true" />
+        <div class="library-footer__legal">
+            <p>&copy; 2026 Sac Xuan Cua Mau. All rights reserved.</p>
+            <div class="library-footer__links">
+                <a href="/library.html">Privacy Policy</a>
+                <a href="/library.html">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/app.js"></script>
+    <script>
+        (function () {
+            const tabs = document.querySelectorAll(".library-tab");
+            const panels = document.querySelectorAll(".library-panel");
+
+            tabs.forEach((tab) => {
+                tab.addEventListener("click", () => {
+                    const target = tab.dataset.target;
+
+                    tabs.forEach((item) => {
+                        const active = item === tab;
+                        item.classList.toggle("is-active", active);
+                        item.setAttribute("aria-selected", active ? "true" : "false");
+                    });
+
+                    panels.forEach((panel) => {
+                        const active = panel.dataset.panel === target;
+                        panel.classList.toggle("is-active", active);
+                        panel.hidden = !active;
+                    });
+                });
+            });
+        })();
+    </script>
+</body>
+</html>

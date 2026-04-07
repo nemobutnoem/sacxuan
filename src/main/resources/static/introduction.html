@@ -8,28 +8,10 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@600;700;800;900&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/site-layout.css" />
 </head>
-<body class="introduction-page">
-    <header class="intro-header">
-        <div class="intro-header__inner">
-            <a class="intro-brand" href="/index.html" aria-label="Sac Xuan Cua Mau">
-                <span class="intro-brand__cap">S</span><span class="intro-brand__rest">&#7855;c Xu&#226;n C&#7917;a M&#7851;u</span>
-            </a>
-
-            <nav class="intro-nav" aria-label="Primary">
-                <a class="is-active" href="/introduction.html">Introduction</a>
-                <a href="/index.html#knowledge-core">Knowledge</a>
-                <a href="/index.html#temples">Temples and Palaces</a>
-                <a href="/index.html#culture-arts">Culture &amp; Arts</a>
-                <a href="/index.html#community">Community</a>
-                <a href="/index.html#library">Library</a>
-            </nav>
-
-            <button class="intro-search" type="button" aria-label="Search">
-                <img src="/media/intro/header-search.svg" alt="" aria-hidden="true" />
-            </button>
-        </div>
-    </header>
+<body class="introduction-page" data-nav="introduction">
+    <div data-site-header></div>
 
     <main class="intro-page">
         <section class="intro-body">
@@ -98,44 +80,8 @@
             </section>
         </section>
 
-        <footer class="intro-footer">
-            <div class="intro-footer__texture" aria-hidden="true">
-                <img src="/media/intro/figma-image30.png" alt="" />
-            </div>
-
-            <div class="intro-footer__grid">
-                <div class="intro-footer__brand">
-                    <h2>The Radiance of Spring at the Mother&rsquo;s Gate</h2>
-                    <p>Exploring and preserving Vietnam&rsquo;s spiritual heritage through a modern and scholarly lens.</p>
-                </div>
-
-                <div class="intro-footer__column">
-                    <h3>Explore</h3>
-                    <a href="/introduction.html">Introduction</a>
-                    <a href="/index.html#knowledge-core">Knowledge</a>
-                    <a href="/index.html#temples">Temples and Palaces</a>
-                    <a href="/index.html#culture-arts">Culture &amp; Arts</a>
-                    <a href="/index.html#community">Community</a>
-                    <a href="/index.html#library">Library</a>
-                </div>
-
-                <div class="intro-footer__column">
-                    <h3>Connect</h3>
-                    <a href="https://www.facebook.com/" target="_blank" rel="noreferrer">Facebook</a>
-                    <a href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram</a>
-                    <a href="https://www.youtube.com/" target="_blank" rel="noreferrer">YouTube</a>
-                </div>
-            </div>
-
-            <div class="intro-footer__legal">
-                <img class="intro-footer__divider" src="/media/intro/footer-divider.svg" alt="" aria-hidden="true" />
-                <p>&#169; 2026 S&#7855;c Xu&#226;n C&#7917;a M&#7851;u. All rights reserved.</p>
-                <div class="intro-footer__links">
-                    <a href="/index.html#library">Privacy Policy</a>
-                    <a href="/index.html#library">Terms of Service</a>
-                </div>
-            </div>
-        </footer>
     </main>
+    <div data-site-footer></div>
+    <script src="/site-layout.js"></script>
 </body>
 </html>
